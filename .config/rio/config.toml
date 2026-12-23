@@ -1,0 +1,15 @@
+theme = "ayu-mirage"
+padding = [0]
+
+[fonts]
+size = 12
+family = "Maple Mono NF"
+
+[cursor]
+shape = "underline"
+
+[editor]
+program = "hx"
+
+[navigation]
+mode = "NativeTab"
